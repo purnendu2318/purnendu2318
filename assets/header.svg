@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 352" width="1280" height="352" role="img" aria-labelledby="title">
 <title id="title">Purnendu Roy — Java developer, Bengaluru. A basketball play drawn on a half court.</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .play {animation:pass 8s linear infinite}
+  @keyframes pass {to {stroke-dashoffset:-144}}
+}
+</style>
 <defs>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" stroke="#253340" fill="none"/></pattern>
 <linearGradient id="shade"><stop stop-color="#0a151f"/><stop offset="1" stop-color="#122737"/></linearGradient>
@@ -13,7 +19,7 @@
 <path d="M792 116a60 60 0 0 1 0 120"/>
 </g>
 <g stroke="#ff995c" fill="none" stroke-width="4">
-<path d="M855 272Q870 97 1000 82T1153 151" stroke-dasharray="9 9" marker-end="url(#arrow)"/>
+<path d="M855 272Q870 97 1000 82T1153 151" class="play" stroke-dasharray="9 9" marker-end="url(#arrow)"/>
 <circle cx="855" cy="290" r="12"/><circle cx="1040" cy="176" r="10" fill="#ff995c"/>
 </g>
 <path d="M932 208l20 20m0-20-20 20M1105 47l20 20m0-20-20 20M1080 291l20 20m0-20-20 20" stroke="#b4dcd9" stroke-width="4"/>
