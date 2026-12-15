@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="64" viewBox="0 0 950 64">
+<rect width="950" height="64" rx="14" fill="#102131"/>
+<g fill="none" stroke="#ffae74" stroke-width="3" stroke-linejoin="round">
+<path d="M24 29h25v9q0 10-12 10T24 38zM49 31q16 3 0 10M34 24q-6-4 2-10M43 24q-6-4 2-10"/>
+<ellipse cx="202" cy="20" rx="16" ry="6"/><path d="M186 20v24a16 6 0 0 0 32 0V20M186 32a16 6 0 0 0 32 0"/>
+<path d="M374 20l-12 12 12 12M390 20l12 12-12 12M386 14l-8 36"/>
+<path d="M592 20v25M592 36q20 0 20-13"/><circle cx="592" cy="16" r="4"/><circle cx="592" cy="48" r="4"/><circle cx="612" cy="19" r="4"/>
+<circle cx="732" cy="32" r="17"/><path d="M723 32l7 7 12-15"/>
+</g><g font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#fbf4e7">
+<text x="71" y="40">Java</text><text x="233" y="40">MySQL</text><text x="416" y="40">JavaScript</text><text x="631" y="40">Git</text><text x="760" y="40">GitHub Actions</text></g></svg>
