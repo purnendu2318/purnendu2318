@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 352" width="1280" height="352" role="img" aria-labelledby="title">
+<title id="title">Purnendu Roy — Java developer, Bengaluru. A basketball play drawn on a half court.</title>
+<defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" stroke="#253340" fill="none"/></pattern>
+<linearGradient id="shade"><stop stop-color="#0a151f"/><stop offset="1" stop-color="#122737"/></linearGradient>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6" stroke="#ff995c" stroke-width="1" fill="none"/></marker>
+</defs>
+<rect width="1280" height="352" rx="24" fill="url(#shade)"/>
+<rect x="704" width="576" height="352" rx="24" fill="url(#grid)"/>
+<g fill="none" stroke="#66929f" stroke-width="3" opacity=".65">
+<path d="M792 0V352M1230 0V352M1230 90H1040V262H1230M1186 136V216M1230 12H1034C814 12 814 340 1034 340H1230"/>
+<circle cx="1040" cy="176" r="61"/><circle cx="1170" cy="176" r="14"/>
+<path d="M792 116a60 60 0 0 1 0 120"/>
+</g>
+<g stroke="#ff995c" fill="none" stroke-width="4">
+<path d="M855 272Q870 97 1000 82T1153 151" stroke-dasharray="9 9" marker-end="url(#arrow)"/>
+<circle cx="855" cy="290" r="12"/><circle cx="1040" cy="176" r="10" fill="#ff995c"/>
+</g>
+<path d="M932 208l20 20m0-20-20 20M1105 47l20 20m0-20-20 20M1080 291l20 20m0-20-20 20" stroke="#b4dcd9" stroke-width="4"/>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="58" y="62" width="44" height="5" fill="#ff995c"/>
+<text x="122" y="72" fill="#a8d5d4" font-size="21" letter-spacing="4">BENGALURU / INDIA</text>
+<text x="52" y="194" font-size="87" letter-spacing="-4" font-weight="bold" fill="#f9f4e8">Purnendu Roy<tspan fill="#ff995c">.</tspan></text>
+<text x="60" y="270" fill="#ffc29c" font-size="30">Java  ·  SQL  ·  JavaScript</text>
+</g></svg>
