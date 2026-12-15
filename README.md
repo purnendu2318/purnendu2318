@@ -50,6 +50,15 @@ I enjoy turning ideas into working applications, understanding how software work
 
 ## Featured Projects
 
+### [Beyond the Ordinary · Interactive portfolio](https://purnendu2318.github.io/Beyond-The-Ordinary/)
+
+I built six ways to explore the same story using HTML, CSS and vanilla JavaScript. Try switching from Obsidian to Blueprint, then open *The Roy Chronicle* for a printable version of my journey.
+
+[![Preview of six portfolio themes](https://github.com/purnendu2318/Beyond-The-Ordinary/raw/main/docs/themes.gif)](https://purnendu2318.github.io/Beyond-The-Ordinary/)
+
+[Explore the live site](https://purnendu2318.github.io/Beyond-The-Ordinary/) · [Browse the code](https://github.com/purnendu2318/Beyond-The-Ordinary) · [See my original portfolio](https://purnendu-portfolio-mu.vercel.app/)
+
+
 <table>
   <tr>
     <td width="50%" valign="top">
